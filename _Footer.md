@@ -1,1 +1,1 @@
-@copyright Bistec Global Solutions 2023.
+@copyright Bistec Global Services 2023.
