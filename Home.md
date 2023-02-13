@@ -6,5 +6,6 @@ Welcome to the Blockchain Certificates Issuer wiki!
 - [ ] Add Trainers
 - [ ] Add Trainees
 - [ ] Issue Certificates
+- [ ] View Certificate
 - [ ] Verify Certificates
 - [ ] Verify with BlockChain
