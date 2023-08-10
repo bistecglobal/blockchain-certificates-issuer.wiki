@@ -1,4 +1,8 @@
 # Blockchain Certificate Issuer
+<p align="center">
+  <img src="https://i.ibb.co/HpF9nBy/bg.png" alt="logo">
+</p>
+
 ## About
 This innovative project utilizes blockchain technology to offer a comprehensive solution for online certificate validation. In response to the prevalent issue of counterfeit certificates, this approach acts as a robust remedy, guaranteeing the authenticity of certificates through a powerful authentication system.
 The project streamlines the entire lifecycle of certificates, handling everything from initial issuance to validation and secure sharing. By integrating blockchain, it ensures certificates are tamper-proof and traceable, thereby strengthening their legitimacy and trustworthiness.
@@ -83,6 +87,10 @@ Replace the following keys in"**_local.settings.json_**" with active values:
 
 ### MetaMask
 
+<p align="center">
+  <img src="https://i.ibb.co/sKBVvs6/meta.jpg" alt="logo">
+</p>
+
 **Step 1**: Install MetaMask:
 Install the MetaMask extension for your preferred browser (Chrome, Firefox, or Brave) from the respective extension store.
 Follow the installation prompts to add MetaMask to your browser.
@@ -116,6 +124,11 @@ After saving, select the Sepolia network from the network dropdown in MetaMask.
 To get Sepolia Ether for testing, you can use a Sepolia Faucet[ https://sepoliafaucet.com/](https://sepoliafaucet.com/)
 
 ### Truffle
+
+<p align="center">
+  <img src="https://i.ibb.co/16JQnV5/trfull.jpg" alt="logo">
+</p>
+
 
 **Step 1**: Install Truffle:
 Install Truffle globally on your machine if you haven't already:
