@@ -100,7 +100,7 @@ Choose " **Add a network manually** " at the bottom of the network list.
 **Step 4**: Add Sepolia Network:
 In the " **Add a network manually** " section, fill in the following details:
 * Network Name: Sepolia
-* New RPC URL: https://sepolia.infura.io/v3/YOUR_INFURA_PROJECT_ID (replace "YOUR_INFURA_PROJECT_ID" with your actual Infura project ID)
+* New RPC URL: "https://sepolia.infura.io/v3/YOUR_INFURA_PROJECT_ID" (replace "YOUR_INFURA_PROJECT_ID" with your actual Infura project ID)
 * Chain ID: 11155111
 * Symbol (optional): ETH
 
