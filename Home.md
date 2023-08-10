@@ -85,6 +85,8 @@ Replace the following keys in"**_local.settings.json_**" with active values:
 1. Open the solution in Visual Studio.
 2. Run the backend by executing the necessary tasks or launching the application
 
+***
+
 **Blockchain**(optional)
 ### MetaMask
 
@@ -163,3 +165,5 @@ Get Sepolia  Ether for testing from a Sepolia Faucet like [https://sepoliafaucet
 Open a terminal in the src/portals/truffle folder.
 Run the following command to deploy your contracts to the Sepoli  network:
 `truffle migrate --network sepolia`
+
+***
