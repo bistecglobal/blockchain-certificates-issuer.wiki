@@ -68,7 +68,7 @@ Navigate to the backend folder by opening a terminal and using the command: `cd 
 Install the Cosmos DB Emulator on your machine.
 
 **Configure Local Settings:**
-Locate the file "**_local.settings-copy.json_" in the src/backend/BlockchainCertificatesIssuer directory.
+Locate the file "**local.settings-copy.json**" in the src/backend/BlockchainCertificatesIssuer directory.
 Rename "**_local.settings-copy.json_**" to "**_local.settings.json_**".
 
 **Update Connection Details:**
