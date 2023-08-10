@@ -33,7 +33,7 @@ In a world increasingly reliant on digital credentials, this blockchain-based pr
 * For setting up Truffle (more detailed instruction are available [here](https://github.com/truffle-box/react-box) )
 * Steps :
 
-## Frontend Setup:
+### Frontend Setup:
 
 **Fork the Repository:**
 Visit the repository on GitHub.
@@ -61,7 +61,7 @@ Run the command: `nx run blockchain-frontend:serve:development or npm start`
 For more information, explore [nx.dev](https://nx.dev/) to dive deeper into Nx.
 Refer to the [next guide](https://nextjs.org/docs/getting-started) for additional insights into Next.js.
 
-## Backend Setup:
+### Backend Setup:
 Navigate to the backend folder by opening a terminal and using the command: `cd path\to\blockchain-certificates-issuer\src\backend\BlockchainCertificatesIssuer`
 
 **Install Cosmos DB Emulator:**
