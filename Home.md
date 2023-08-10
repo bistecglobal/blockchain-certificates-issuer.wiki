@@ -69,7 +69,7 @@ Refer to the [next guide](https://nextjs.org/docs/getting-started) for additiona
 Navigate to the backend folder by opening a terminal and using the command: `cd path\to\blockchain-certificates-issuer\src\backend\BlockchainCertificatesIssuer`
 
 **Install Cosmos DB Emulator:**
-Install the Cosmos DB Emulator on your machine.
+Install the [Cosmos DB Emulator](https://learn.microsoft.com/en-us/azure/cosmos-db/local-emulator?tabs=ssl-netstd21) on your machine.
 
 **Configure Local Settings:**
 Locate the file "**local.settings-copy.json**" in the src/backend/BlockchainCertificatesIssuer directory.
