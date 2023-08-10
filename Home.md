@@ -81,7 +81,7 @@ Replace the following keys in"**_local.settings.json_**" with active values:
 1. Open the solution in Visual Studio.
 2. Run the backend by executing the necessary tasks or launching the application
 
-## MetaMask
+### MetaMask
 
 **Step 1**: Install MetaMask:
 Install the MetaMask extension for your preferred browser (Chrome, Firefox, or Brave) from the respective extension store.
@@ -111,7 +111,7 @@ After saving, select the Sepolia network from the network dropdown in MetaMask.
 **Step 6**: Get Sepolia Ether:
 To get Sepolia Ether for testing, you can use a Sepolia Faucet[ https://sepoliafaucet.com/](https://sepoliafaucet.com/)
 
-## Truffle
+### Truffle
 
 **Step 1**: Install Truffle:
 Install Truffle globally on your machine if you haven't already:
