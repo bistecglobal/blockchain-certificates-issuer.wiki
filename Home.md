@@ -66,7 +66,10 @@ For more information, explore [nx.dev](https://nx.dev/) to dive deeper into Nx.
 Refer to the [next guide](https://nextjs.org/docs/getting-started) for additional insights into Next.js.
 
 ### Backend Setup:
-Navigate to the backend folder by opening a terminal and using the command: `cd path\to\blockchain-certificates-issuer\src\backend\BlockchainCertificatesIssuer`
+Navigate to the backend folder by opening a terminal and using the command: 
+```shell
+cd path\to\blockchain-certificates-issuer\src\backend\BlockchainCertificatesIssuer
+```
 
 **Install Cosmos DB Emulator:**
 Install the [Cosmos DB Emulator](https://learn.microsoft.com/en-us/azure/cosmos-db/local-emulator?tabs=ssl-netstd21) on your machine.
