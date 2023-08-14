@@ -180,5 +180,47 @@ Run the following command to deploy your contracts to the Sepoli  network:
 ```sh
 truffle migrate --network sepolia
 ```
+# F&Q
+If you don't already have a "**_local.settings-copy.json_**" file 
+
+**Add Configuration to local.settings.json**
+
+Open your preferred code editor (e.g., Visual Studio Code).
+In Visual Studio Code, navigate to the src/backend/BlockchainCertificatesIssuer folder within your project directory.
+
+**Step 1**: Create local.settings.json (If Not Exist):
+
+If you don't already have a local.settings.json file in the BlockchainCertificatesIssuer folder, follow these steps to create one:
+Right-click within the BlockchainCertificatesIssuer folder.
+Select "New" from the context menu.
+Choose "File" to create a new file.
+Name the file local.settings.json (make sure the name is exact and without any additional extensions).
+
+**Step 2**: Add Configuration
+
+Open the local.settings.json file you just created or located in the BlockchainCertificatesIssuer folder.
+
+Within the file, add the configuration values as shown in the example below:
+```sh
+{
+    "IsEncrypted": false,
+    "Values": {
+        "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+        "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+        "RepositoryOptions:CosmosConnectionString": "AccountEndpoint=https://localhost:8081/;AccountKey=C2y6yDjf5/R+ob0N8A7Cgv30VRDJIWEHLM+4QDU5DE2nQ9nDuVTqobD4b8mGGyPMbIZnqyMsEcaGQy67XIw/Jw==",
+        "RepositoryOptions:DatabaseId": "CertificatesDB"
+    },
+    "Host": {
+        "LocalHttpPort": 7071,
+        "CORS": "*",
+        "CORSCredentials": false
+    }
+}
+```
+Make sure to replace the values for RepositoryOptions:CosmosConnectionString and RepositoryOptions:DatabaseId with your actual Cosmos DB connection string and database ID.
+
+**Step 3** : Save Changes
+
+After adding or updating the configuration values, save the local.settings.json file.
 
 ***
