@@ -180,7 +180,7 @@ Run the following command to deploy your contracts to the Sepoli  network:
 ```sh
 truffle migrate --network sepolia
 ```
-# F&Q
+# Q & A
 1.If you don't already have a "**_local.settings-copy.json_**" file 
 
 **Add Configuration to local.settings.json**
